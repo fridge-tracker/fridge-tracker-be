@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - include:
+      file: migration/20250711_create_uuid_extension.sql
+      relativeToChangelogFile: true
+  - include:
+      file: migration/20250712_create_app_user_table.yaml
+      relativeToChangelogFile: true
