@@ -5,3 +5,6 @@ databaseChangeLog:
   - include:
       file: migration/20250712_create_app_user_table.yaml
       relativeToChangelogFile: true
+  - include:
+      file: migration/20250718_create_good_table.yaml
+      relativeToChangelogFile: true
