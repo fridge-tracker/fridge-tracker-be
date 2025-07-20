@@ -22,6 +22,6 @@ public class UserController {
     public ResponseEntity<Void> registerUser(@Valid @RequestBody UserRegistrationRequest request) {
         var command = userRegistrationMapper.map(request);
         userService.register(command);
-        return ResponseEntity.ok().build();
+        return ResponseEntity.noContent().build();
     }
 }

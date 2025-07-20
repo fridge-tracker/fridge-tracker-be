@@ -11,4 +11,12 @@ public interface UserRepository {
      * @return the saved User object.
      */
     AppUser save(AppUser appUser);
+
+    /**
+     * Retrieves an AppUser based on the given unique identifier.
+     *
+     * @param id the unique identifier of the user to retrieve.
+     * @return the AppUser associated with the provided userId, or null if no user is found.
+     */
+    AppUser findByReference(String id);
 }

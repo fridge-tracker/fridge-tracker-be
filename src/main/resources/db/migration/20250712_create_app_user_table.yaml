@@ -9,6 +9,7 @@ databaseChangeLog:
                   constraints:
                     nullable: false
                     primaryKey: true
+                    unique: true
                     primaryKeyName: pk_app_user_id
                   name: id
                   type: VARCHAR(36)

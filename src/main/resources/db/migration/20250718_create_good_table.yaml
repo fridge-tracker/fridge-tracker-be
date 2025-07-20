@@ -1,0 +1,66 @@
+databaseChangeLog:
+  - changeSet:
+      id: 45c0a470-d471-49f6-af16-95cb9ce5f5d8
+      author: nikola.protic
+      changes:
+        - createTable:
+            columns:
+              - column:
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+                    primaryKeyName: pk_good
+                  name: id
+                  type: VARCHAR(36)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: version
+                  type: INTEGER
+              - column:
+                  constraints:
+                    nullable: false
+                  name: created_on
+                  type: TIMESTAMP
+              - column:
+                  constraints:
+                    nullable: false
+                  name: created_by
+                  type: VARCHAR(36)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: updated_on
+                  type: TIMESTAMP
+              - column:
+                  constraints:
+                    nullable: false
+                  name: updated_by
+                  type: VARCHAR(36)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: name
+                  type: VARCHAR(255)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: description
+                  type: VARCHAR(255)
+              - column:
+                  constraints:
+                    nullable: false
+                  name: best_before_date
+                  type: DATE
+              - column:
+                  constraints:
+                    nullable: false
+                  name: time_stored
+                  type: DATETIME
+              - column:
+                  name: user_id
+                  type: varchar(36)
+                  constraints:
+                    foreignKeyName: fk_good_user_id
+                    references: app_user(id)
+            tableName: good
