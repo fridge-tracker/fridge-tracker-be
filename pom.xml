@@ -92,10 +92,6 @@
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-jooq</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-oauth2-resource-server</artifactId>
         </dependency>
         <dependency>
@@ -145,32 +141,6 @@
                     </excludes>
                 </configuration>
             </plugin>
-<!--            <plugin>-->
-<!--                <groupId>org.liquibase</groupId>-->
-<!--                <artifactId>liquibase-maven-plugin</artifactId>-->
-<!--                <version>${liquibase.maven.plugin.version}</version>-->
-<!--                <configuration>-->
-<!--                    <searchPath>src/main/resources</searchPath>-->
-<!--                    <changeLogFile>/db/migrations.yaml</changeLogFile>-->
-<!--                    <driver>org.postgresql.Driver</driver>-->
-<!--                    &lt;!&ndash; Again, this URL has been set by groovy, above &ndash;&gt;-->
-<!--                    &lt;!&ndash;suppress UnresolvedMavenProperty &ndash;&gt;-->
-<!--                    <url>${jooq.db.url}</url>-->
-<!--                    <username>${jooq.db.username}</username>-->
-<!--                    <password>${jooq.db.password}</password>-->
-<!--                </configuration>-->
-<!--                <executions>-->
-<!--                    <execution>-->
-
-<!--                        &lt;!&ndash; We run the migration in the same phase, before jOOQ's-->
-<!--                             code generation &ndash;&gt;-->
-<!--                        <phase>generate-sources</phase>-->
-<!--                        <goals>-->
-<!--                            <goal>update</goal>-->
-<!--                        </goals>-->
-<!--                    </execution>-->
-<!--                </executions>-->
-<!--            </plugin>-->
         </plugins>
     </build>
 

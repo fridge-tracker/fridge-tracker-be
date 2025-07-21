@@ -1,0 +1,445 @@
+{
+	"info": {
+		"_postman_id": "52961c54-da9a-42ec-9440-15549c28de6f",
+		"name": "FridgeTracker",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46655021"
+	},
+	"item": [
+		{
+			"name": "JWT",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "tokenType",
+							"value": "Bearer",
+							"type": "string"
+						},
+						{
+							"key": "accessToken",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJrZWk1VVk4dmQ0N2ZUYkFES0hVWF9IZXQ3ZktjakdnV3RGZHVMOXpzUlM4In0.eyJleHAiOjE3NTIxNTQ3OTEsImlhdCI6MTc1MjE1NDQ5MSwianRpIjoib25ydHJvOmZiOGFkNGMyLWRkOGQtZTUxNy0yMDU2LThkN2M2Y2U2MDdhMCIsImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6ODA4MC9yZWFsbXMvZnJpZGdlLXRyYWNrZXIiLCJhdWQiOiJhY2NvdW50Iiwic3ViIjoiNWJlOTA4NmYtOWRlYS00MWY5LWJlMTYtZGZiZmNiOTI1OWNiIiwidHlwIjoiQmVhcmVyIiwiYXpwIjoiZnJpZGdlLXRyYWNrZXIiLCJzaWQiOiI2OTNlZjQ3MC01MmJlLTQxYzAtYWVhNS0wMjc0YmUxZTRiNTciLCJhY3IiOiIxIiwiYWxsb3dlZC1vcmlnaW5zIjpbIi8qIl0sInJlYWxtX2FjY2VzcyI6eyJyb2xlcyI6WyJvZmZsaW5lX2FjY2VzcyIsImRlZmF1bHQtcm9sZXMtZnJpZGdlLXRyYWNrZXIiLCJ1bWFfYXV0aG9yaXphdGlvbiIsInVzZXIiXX0sInJlc291cmNlX2FjY2VzcyI6eyJhY2NvdW50Ijp7InJvbGVzIjpbIm1hbmFnZS1hY2NvdW50IiwibWFuYWdlLWFjY291bnQtbGlua3MiLCJ2aWV3LXByb2ZpbGUiXX19LCJzY29wZSI6ImVtYWlsIHByb2ZpbGUiLCJlbWFpbF92ZXJpZmllZCI6ZmFsc2UsIm5hbWUiOiJKb2UgRG9lIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiam9lX2RvZSIsImdpdmVuX25hbWUiOiJKb2UiLCJmYW1pbHlfbmFtZSI6IkRvZSIsImVtYWlsIjoiam9lX2RvZUBnbWFpbC5jb20ifQ.wu0lwi9SOOBMBFFAsdylM5Ef0DZCrr3fyTgdNgvkwb4mo1InZ3O7qTeovj1R5SxKr8J12WwIIt313rOCPKDd2EEWi48vzara5t5A1w7k0OJkHLFLpue801EVUdaRG1BgkwyxN3hthVYK2iT0k_mKYnEvu4EPIInDuOkgsUD2ixzPYgYL5KwaQ76killt5PJgdpc-ij0CCaLZfkKY0_A8WSz6fgEtanrQ4mUO88k1S813jPB4PiuaT4pmQdc8AIJyiebSRyOtQzC23PeUz0oGJr00u2GTF2G9o7GI_fzHJw8nHU6spq3J33ysVcF3Ghn3Jz1SU4Ue-phr5o_7tGt6gg",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "Joe Doe token",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "12345678",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "joe_doe",
+							"type": "string"
+						},
+						{
+							"key": "grant_type",
+							"value": "password_credentials",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "fridge-tracker",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "aafWga20ODSVdaXrnuKVSUyPpuJ650JE",
+							"type": "string"
+						},
+						{
+							"key": "accessTokenUrl",
+							"value": "http://localhost:8080/realms/fridge-tracker/protocol/openid-connect/token",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "client_id",
+							"value": "fridge-tracker",
+							"type": "text"
+						},
+						{
+							"key": "client_secret",
+							"value": "aafWga20ODSVdaXrnuKVSUyPpuJ650JE",
+							"type": "text"
+						},
+						{
+							"key": "grant_type",
+							"value": "password",
+							"type": "text"
+						},
+						{
+							"key": "username",
+							"value": "joe_doe",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345678",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8080/realms/fridge-tracker/protocol/openid-connect/token",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"realms",
+						"fridge-tracker",
+						"protocol",
+						"openid-connect",
+						"token"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "RegisterUser",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept-Language",
+						"value": "de",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"firstName\": \"Jane\",\n    \"lastName\": \"Doe\",\n    \"email\": \"jane_doe@fridgetracker.com\",\n    \"password\": \"12345678\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseURL}}/v1/users/register",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"v1",
+						"users",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "AddGood",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "username",
+							"value": "jane_doe@fridgetracker.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "Jane Doe token",
+							"type": "string"
+						},
+						{
+							"key": "grant_type",
+							"value": "password_credentials",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "",
+							"type": "string"
+						},
+						{
+							"key": "accessTokenUrl",
+							"value": "http://localhost:8082/realms/fridge-tracker/protocol/openid-connect/token",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "mAhvlsi9IK95Jn8TK4CKx3Kkcp523eGD",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "fridge-tracker-be",
+							"type": "string"
+						},
+						{
+							"key": "tokenType",
+							"value": "Bearer",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "12345678",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept-Language",
+						"value": "de",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Fresh Milk\",\n    \"description\": \"Organic whole milk\",\n    \"timeStored\": \"2025-07-19T10:30:00\",\n    \"bestBeforeDate\": \"2025-07-26\"\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseURL}}/v1/goods",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"v1",
+						"goods"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "UpdateGood",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "username",
+							"value": "jane_doe@fridgetracker.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "Jane Doe token",
+							"type": "string"
+						},
+						{
+							"key": "grant_type",
+							"value": "password_credentials",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "",
+							"type": "string"
+						},
+						{
+							"key": "accessTokenUrl",
+							"value": "http://localhost:8082/realms/fridge-tracker/protocol/openid-connect/token",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "mAhvlsi9IK95Jn8TK4CKx3Kkcp523eGD",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "fridge-tracker-be",
+							"type": "string"
+						},
+						{
+							"key": "tokenType",
+							"value": "Bearer",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "12345678",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Fresh Milk\",\n    \"description\": \"Organic whole milk\",\n    \"timeStored\": \"2025-08-19T10:30:00\",\n    \"bestBeforeDate\": \"2025-07-26\"\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseURL}}/v1/goods/f2e0cb2e-d593-4f2c-8886-4660eb87b9b1",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"v1",
+						"goods",
+						"f2e0cb2e-d593-4f2c-8886-4660eb87b9b1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GoodsOverview",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "RemoveGood",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "username",
+							"value": "jane_doe@fridgetracker.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "Jane Doe token",
+							"type": "string"
+						},
+						{
+							"key": "grant_type",
+							"value": "password_credentials",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "",
+							"type": "string"
+						},
+						{
+							"key": "accessTokenUrl",
+							"value": "http://localhost:8082/realms/fridge-tracker/protocol/openid-connect/token",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "mAhvlsi9IK95Jn8TK4CKx3Kkcp523eGD",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "fridge-tracker-be",
+							"type": "string"
+						},
+						{
+							"key": "tokenType",
+							"value": "Bearer",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "12345678",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Accept-Language",
+						"value": "de",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Fresh Milk\",\n    \"description\": \"Organic whole milk\",\n    \"timeStored\": \"2025-07-19T10:30:00\",\n    \"bestBeforeDate\": \"2025-07-26\"\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseURL}}/v1/goods/3dd656e7-2849-4149-9c61-1bf2abda367c",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"v1",
+						"goods",
+						"3dd656e7-2849-4149-9c61-1bf2abda367c"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "http://localhost:8081",
+			"type": "default"
+		}
+	]
+}
